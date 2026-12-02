@@ -252,8 +252,8 @@ class PomodoroViewModel(application: Application) : AndroidViewModel(application
             )
             // Botones
             .addAction(R.drawable.baseline_pause_circle_24, "Pausar", pausePendingIntent)
-            .addAction(R.drawable.ic_resume, "Reanudar", resumePendingIntent)
-            .addAction(R.drawable.ic_stop, "Terminar", endPendingIntent)
+            .addAction(R.drawable.ic_resume, "Continuar", resumePendingIntent)
+            .addAction(R.drawable.ic_stop, "Detener", endPendingIntent)
 
         if (_currentPhase.value == Phase.BREAK) {
             builder.addAction(
