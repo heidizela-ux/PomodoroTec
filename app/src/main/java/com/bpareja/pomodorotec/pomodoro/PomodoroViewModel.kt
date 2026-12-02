@@ -197,8 +197,7 @@ class PomodoroViewModel(application: Application) : AndroidViewModel(application
             else R.drawable.break_image
         )
         val style = NotificationCompat.BigPictureStyle().bigPicture(bigImage)
-
-        val notificationColor = if (_currentPhase.value == Phase.FOCUS) Color.rgb(178, 34, 34) else Color.rgb(46, 139, 87)
+        val notificationColor = if (_currentPhase.value == Phase.FOCUS) Color.rgb(30, 90, 200) else Color.rgb(255, 140, 0)
 
         val vibrationPattern = if (_currentPhase.value == Phase.FOCUS)
             longArrayOf(0, 100, 100, 100)
