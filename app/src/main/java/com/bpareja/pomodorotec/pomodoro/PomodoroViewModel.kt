@@ -200,9 +200,9 @@ class PomodoroViewModel(application: Application) : AndroidViewModel(application
         val notificationColor = if (_currentPhase.value == Phase.FOCUS) Color.rgb(30, 90, 200) else Color.rgb(255, 140, 0)
 
         val vibrationPattern = if (_currentPhase.value == Phase.FOCUS)
-            longArrayOf(0, 100, 100, 100)
+            longArrayOf(0, 200, 100, 200, 100, 200)
         else
-            longArrayOf(0, 500, 500)
+            longArrayOf(0, 800, 300, 800)
 
         // Intents para acciones
         val pauseIntent = Intent(context, PomodoroReceiver::class.java).apply { action = "PAUSE_TIMER" }
